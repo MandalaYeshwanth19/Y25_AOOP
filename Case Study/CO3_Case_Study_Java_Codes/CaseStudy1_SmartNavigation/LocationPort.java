@@ -1,1 +1,0 @@
-interface LocationPort { Point current(); }

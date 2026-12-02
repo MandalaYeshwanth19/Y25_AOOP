@@ -1,1 +1,0 @@
-record Order(Point destination) {}
