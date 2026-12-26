@@ -1,0 +1,4 @@
+First 5 taps: bank timeout; breaker OPEN.
+Next 495 taps: fail fast; provisional clearance.
+Durable pending debits (including first 5 uncertain outcomes): 500.
+PASS: all 500 unique taps settled once; no pending outbox records.

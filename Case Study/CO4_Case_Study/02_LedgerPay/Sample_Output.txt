@@ -1,0 +1,4 @@
+503 injected
+TCP reset injected
+200 initial calls -> 800 LedgerCore calls -> 3200 bank calls (16x).
+PASS: idempotency, concurrent deduplication, faults and budget.

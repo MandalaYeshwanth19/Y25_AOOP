@@ -1,0 +1,8 @@
+Relay stopped after publish, before marking SENT.
+T1: seat A12 reserved
+T2: fare captured, 45000 paise
+T3: registration failed (RouteMaintenanceError)
+C2 pending: acknowledgement lost, retry same refund key
+C2: refund acknowledged
+C1: seat released
+PASS: atomic outbox, duplicate event handling and reverse compensation.

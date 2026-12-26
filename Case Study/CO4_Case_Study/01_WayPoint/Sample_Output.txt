@@ -1,0 +1,7 @@
+Programmer error detected
+OUTCOME_UNKNOWN - reconciliation queued: T101:1
+DEFERRED_SETTLEMENT - provisional exit: TS09AB1234
+DEFERRED_SETTLEMENT - provisional exit: TS09AB5678
+Reconciled: T101:1
+Reconciled: T102:1
+PASS: both exits settled exactly once.

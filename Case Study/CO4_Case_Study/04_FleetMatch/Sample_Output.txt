@@ -1,0 +1,8 @@
+ETA attempt 1 failed: TimeoutException
+ETA attempt 2 failed: TimeoutException
+ETA attempt 3 failed: TimeoutException
+ETA attempt 4 failed: TimeoutException
+ETA attempt 5 failed: TimeoutException
+EtaDisplay[seconds=1102, label=Approximate ETA]
+Refreshed: EtaAvailable[seconds=180]
+PASS: timeout, retry, breaker, idempotent dispatch and local fallback.
