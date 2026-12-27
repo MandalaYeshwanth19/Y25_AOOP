@@ -1,0 +1,33 @@
+# Target and build outputs
+backend/target/
+frontend/dist/
+frontend/node_modules/
+.idea/
+*.iml
+*.class
+
+# Logs and environment
+*.log
+.env
+.env.local
+.DS_Store
+Thumbs.db
+
+# Secrets and local config
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+application-local.yaml
+*.pem
+*.key
+
+# Backup files
+*.bak
+*.backup_*
+
+# Extra build, cache and IDE/OS files
+.vite/
+.vscode/
+*.swp
+desktop.ini
